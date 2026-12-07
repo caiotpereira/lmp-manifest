@@ -10,7 +10,7 @@
   <project name="lmp-tools" path="tools/lmp-tools" remote="fio">
     <linkfile dest="setup-environment" src="setup-environment"/>
   </project>
-  <project name="meta-lmp" path="layers/meta-lmp" remote="fork" revision="9b6134721f628441aec0b0bbdd515bce12f09acc"/>
+  <project name="meta-lmp" path="layers/meta-lmp" remote="fork" revision="f68d35d240a92c4d14dd8e514304869918ed17f9"/>
   <project name="meta-clang" path="layers/meta-clang" revision="5bce7e26a38a58bb52242494e54ab2af40009574"/>
   <project name="meta-openembedded" path="layers/meta-openembedded" revision="2db6aece32c7f8ebf6015b468e1b4e21de072e3b"/>
   <project name="meta-security" path="layers/meta-security" revision="b13f1705d723650de61277670c8a76aadea4cfdd"/>
